@@ -50,3 +50,26 @@
 - Paso 1 · Continuar la numeración de ParguelaPlus
 - Creo un backup por si acaso
 ![img_28.png](Capturas/img_28.png)
+![img_29.png](Capturas/img_29.png)
+![img_30.png](Capturas/img_30.png)
+- Paso 2 · Facturas recibidas
+![img_31.png](Capturas/img_31.png)
+## Exportar y verificar
+- Paso 1 · Exportar
+## Un módulo más para ParguelaPlus
+![img_32.png](Capturas/img_32.png)
+![img_33.png](Capturas/img_33.png)
+- Elección y justificación:
+  Para el día a día de ParguelaPlus S.L. se ha elegido el módulo Proyectos frente a Punto de venta (TPV) y Empleados por el modelo de negocio real de la empresa: su actividad principal es la venta B2B de equipamiento informático y servicios técnicos especializados (instalación de equipos, soporte por horas y mantenimiento mensual a empresas como Hotel Ría de Arousa S.A., Distribuciones Atlántico S.L. o Academia Castelao S.Coop.), no la venta minorista de mostrador con caja registradora (TPV). Además, la plantilla actual es reducida, por lo que organizar las entregas e intervenciones técnicas aporta un valor operativo inmediato.
+
+Alcance en Odoo 19 Community:
+La edición Community cubre íntegramente la creación de proyectos por cliente o área, tableros Kanban con etapas de seguimiento (Pendiente, En curso, Finalizado), asignación de tareas, fechas límite y registro de notas/actividad, dejando únicamente para Enterprise funciones avanzadas como el diagrama Gantt nativo o la planificación de turnos (Planning).
+
+Configuración realizada:
+Se ha instalado el módulo Proyectos, se ha creado el proyecto Mantenimiento e Instalaciones con tres etapas de flujo de trabajo y se han dado de alta tareas reales vinculadas a los clientes y servicios facturados en octubre.
+##  Copia de seguridad final
+![img_34.png](Capturas/img_34.png)
+
+## USO DE LA IA:
+- Le pedi varias guias de donde habia que clickar o con el temas de las facturas que datos tenia que ver para no equivocarme al escribirlos.
+- Tambien le pedi que me arreglase el texto que escribi para el apartado de "Un módulo más para ParguelaPlus" para que fuese mas profesional.
